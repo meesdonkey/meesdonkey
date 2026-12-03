@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am currently working for nvidia<br>i know C languages, javascript, html, css, python, sql, django, typescript. i am born in 2009
+i am currently working for nvidia<br>i know good alot english C2 rank, I am miljoner.
 
 
 # 💻 Tech Stack:
